@@ -7,7 +7,7 @@
 
 ### 👋 Sobre mí
 
-- Desarrollador full-stack en **Offal Exp S.A.** (frigorífico, Buenos Aires). Diseño, construyo y mantengo la **plataforma de sistemas internos** de la empresa: más de 20 aplicaciones web en Azure que reemplazaron formularios en papel y planillas en calidad, logística, mantenimiento, compras y gerencia.
+- Desarrollador full-stack en **Offal Exp S.A.** (exportadora de carnes, Buenos Aires). Diseño, construyo y mantengo la **plataforma de sistemas internos** de la empresa: más de 20 aplicaciones web en Azure que reemplazaron formularios en papel y planillas en calidad, logística, mantenimiento, compras y gerencia.
 - Stack de todos los días: **React (Vite) + Node.js (Express) + SQL Server / Azure SQL**, desplegado en **Azure App Service** con CI/CD en **GitHub Actions** e inicio de sesión único con Entra ID.
 - También hago integraciones entre sistemas de gestión e industriales: ERP (SQL), control de accesos (Hikvision), RRHH (Humand), EDI con cadenas de supermercados, PLC y balanzas, Microsoft Graph, bots de Slack, y aplicaciones **.NET / Blazor** cuando el proyecto lo pide.
 - Aparte, diseño y desarrollo sitios web para clientes, desde landing pages hasta sitios completos.
